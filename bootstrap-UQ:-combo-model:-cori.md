@@ -1,11 +1,11 @@
 1. 	modified:   workflows/common/sh/langs-app-cori.sh
   
-`    +export KMP_BLOCKTIME=1`
-    `+export KMP_SETTINGS=1`
-    `+export KMP_AFFINITY="granularity=fine,verbose,compact,1,0"`
-    `+export OMP_NUM_THREADS=68`
-    `+export NUM_INTER_THREADS=1`
-    `+export NUM_INTRA_THREADS=68`
+``    +export KMP_BLOCKTIME=1``
+    ``+export KMP_SETTINGS=1``
+    ``+export KMP_AFFINITY="granularity=fine,verbose,compact,1,0"``
+    ``+export OMP_NUM_THREADS=68``
+    ``+export NUM_INTER_THREADS=1``
+    ``+export NUM_INTRA_THREADS=68``
 
 2. 	modified:   workflows/common/sh/model.sh
 
